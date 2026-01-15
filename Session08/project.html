@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: rgb(239, 220, 220);
+        }
+
+        .info {
+            background-color: rgb(144, 98, 33);
+            padding: 15px;
+        }
+
+        h1 {
+            color: rgb(200, 66, 66);
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+            color: black;
+            font-size: 18px;
+        }
+
+        .section {
+            text-align: center;
+            background-color: rgb(212, 123, 123);
+            padding: 5px;
+        }
+
+        a {
+            text-decoration: none;
+            padding: 5px;
+            color: brown;
+        }
+
+        a:hover {
+            background-color: brown;
+            color: white;
+            border-radius: 5px;
+            padding: 0 10px;
+        }
+
+        .banner {
+            position: relative;
+            width: 100%;
+        }
+
+        .banner img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        /* Ô chữ */
+        .text-box {
+            position: absolute;
+            right: 40px;
+            bottom: 40px;
+            background: white;
+            padding: 20px 25px;
+            border-radius: 10px;
+            width: 320px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .text-box h3 {
+            margin: 0 0 10px;
+            font-size: 20px;
+            color: #5a3b1e;
+        }
+
+        .text-box p {
+            margin: 0;
+            font-size: 18px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        .thead {
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            background-color: rgb(247, 252, 251);
+            justify-content: center;
+            background-color: rgb(239, 220, 220);
+        
+        }
+        .thead p{
+            color: black;
+            text-align: center;
+        }
+
+        .thead_1,
+        .thead_2,
+        .thead_3 {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 15px;
+            width: 250px;
+            margin: 10px;
+            color:rgb(200, 66, 66) ;
+            text-align: center;
+            background-color: white;
+        }
+        .thead :hover{
+            transform: translateY(-5px);
+        }
+        h2{
+            text-align: center;
+            color: rgb(200, 66, 66);
+        }
+        .h2{
+    
+             margin: 10px;
+        }
+        .tbody{
+            text-align: center;
+        }
+        .tbody p{
+            color: black;
+        }
+        .tfoot{
+            color: white;
+            text-align: center;
+            background-color: brown;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="info">
+        <h1>Đội Ngũ Bác Sĩ Nha Khoa</h1>
+        <p>Chuyên môn cao - Tận tâm - Uy tín hàng đầu</p>
+    </div>
+    <div class="section">
+        <a href="./project.html">Trang chủ</a>
+        <a href="./introduction.html">Giới thiệu</a>
+        <a href="./doctor.html">Bác sĩ</a>
+    </div>
+    <div class="banner">
+        <img src="anhbac.jpg" alt="">
+
+        <div class="text-box">
+            <h3>Nơi gửi trọn niềm tin nụ cười</h3>
+            <p>
+                Phòng khám quy tụ đội ngũ bác sĩ nha khoa giàu kinh nghiệm,
+                áp dụng công nghệ hiện đại trong điều trị.
+            </p>
+        </div>
+    </div>
+     <div class="h2">
+        <h2>Đội ngũ bác Sĩ</h2>
+     </div>
+    <div class="thead">
+            <div class="thead_1">
+                <h3>BS.Nguyễn Văn A</h3>
+                <p>Chuyên khoa Răng Hàm Mặt</p>
+            </div>
+            <div class="thead_2">
+                <h3>BS.Trần Thị B</h3>
+                <p>Chuyên chỉnh khoa</p>
+            </div>
+            <div class="thead_3">
+                <h3>BS.Lê Văn C</h3>
+                <p>Nha khoa trẻ em</p>
+            </div>
+    </div>
+    <div class="tbody">
+        <h2>Uy tín & cam kết</h2>
+        <p>✓ Bác sĩ có chứng chỉ hành nghề</p>
+        <p>✓ Thiết bị hiện đại</p>
+        <p>✓ Hơn 10.000 khách hàng tin tưởng</p>
+    </div>
+    <div class="tfoot">
+        <p>&COPY;2026 Trung tâm Nha khoa uy tín</p>
+        <p>Hotline: 0900 111 222</p>
+    </div>
+</body>
+
+</html>

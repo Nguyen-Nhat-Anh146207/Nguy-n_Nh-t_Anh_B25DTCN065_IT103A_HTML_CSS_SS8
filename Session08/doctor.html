@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(239, 220, 220);
+        }
+
+        .info {
+            background-color: rgb(144, 98, 33);
+            padding: 15px;
+        }
+
+        h1 {
+            color: rgb(200, 66, 66);
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+            color: black;
+            font-size: 18px;
+        }
+
+        .section {
+            text-align: center;
+            background-color: rgb(212, 123, 123);
+            padding: 5px;
+        }
+
+        a {
+            text-decoration: none;
+            padding: 5px;
+            color: brown;
+        }
+
+        a:hover {
+            background-color: brown;
+            color: white;
+            border-radius: 5px;
+            padding: 0 10px;
+        }
+
+        h2 {
+            color: rgb(200, 66, 66);
+            text-align: center;
+            margin: 15px;
+        }
+
+        .service {
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            background-color: rgb(239, 220, 220);
+            justify-content: center;
+        }
+
+        .service_1,
+        .service_2,
+        .service_3 {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 15px;
+            width: 250px;
+            margin: 10px;
+            background-color: white;
+            text-align: center;
+            color: rgb(200, 66, 66);
+        }
+
+        .p {
+            color: rgb(200, 66, 66);
+        }
+
+        .service_1 img,
+        .service_2 img,
+        .service_3 img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #ccc;
+        }
+
+        .service :hover {
+            transform: translateY(-5px);
+        }
+
+        .tfoot {
+            background-color: brown;
+            padding: 15px;
+            text-align: center;
+            font-size: 16px;
+            position: relative;
+        }
+
+
+        .tfoot p {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="info">
+        <h1>Đội Ngũ Bác Sĩ </h1>
+        <p>Chuyên môn cao - Tận tâm với bệnh nhân</p>
+    </div>
+    <div class="section">
+        <a href="./project.html">Trang chủ</a>
+        <a href="./introduction.html">Giới thiệu</a>
+        <a href="./doctor.html">Bác sĩ</a>
+    </div>
+    <h2>Gặp gỡ các bác sĩ của chúng tôi</h2>
+    <div class="service">
+        <div class="service_1">
+            <img src="bacsiA.jpg" alt="">
+            <h3>BS.Nguyễn Thị A</h3>
+            <p class="p">Chuyên khoa Răng Hàm Mặt</p>
+            <p>10+ năm kinh nghiệm</p>
+        </div>
+        <div class="service_2">
+            <img src="bacsiB.jfif" alt="">
+            <h3>BS.Trần Thị B</h3>
+            <p class="p">Chuyên chỉnh nha</p>
+            <p>8+ năm kinh nghiệm</p>
+        </div>
+        <div class="service_3">
+            <img src="bacsiC.jfif" alt="">
+            <h3>BS.Lê Văn C</h3>
+            <p class="p">Nha khoa trẻ em</p>
+            <p class=>6+ năm kinh nghiệm</p>
+        </div>
+    </div>
+    <div class="tfoot">
+        <p>&COPY;2026 Trung tâm Nha khoa uy tín</p>
+        <p>Hotline: 0900 111 222</p>
+    </div>
+</body>
+
+</html>
